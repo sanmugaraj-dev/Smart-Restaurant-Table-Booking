@@ -1,0 +1,337 @@
+/* --- GLOBAL DECLARATION --- */
+
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+html {
+  font-size: 62.5%;
+}
+body {
+  font-family: sans-serif;
+  width: 90vw;
+  height: 100dvh;
+  margin: 20px auto;
+  color: #343a40;
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: 6.2rem;
+}
+
+h2 {
+  font-size: 4.8rem;
+}
+
+h3 {
+  font-size: 4rem;
+}
+
+p {
+  font-size: 2rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+a {
+  font-size: 1.6rem;
+  font-weight: 400;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+/*--- HEADING NAVBAR ---*/
+
+.head-navbar {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+  padding: 0.5rem;
+  width: 100%;
+}
+
+.headnav-links {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.nav-links {
+  color: #000;
+  position: relative;
+}
+
+.nav-links::before {
+  content: "";
+  position: absolute;
+  top: 16px;
+  left: 0px;
+  width: 0%;
+  height: 3px;
+  background: #e67700;
+  transition: width 0.3s;
+}
+
+.nav-links:hover::before {
+  width: 100%;
+}
+
+/*--- HERO SECTION ---*/
+
+.hero-img {
+  width: 90vw;
+  border-radius: 10px;
+}
+
+.hero-container {
+  position: relative;
+}
+
+.hero-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #fff;
+  text-align: center;
+}
+
+.herotext-heading {
+  font-size: 6.4rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  text-shadow: 0 0 10px #000;
+}
+.hero-para {
+  font-size: 2rem;
+  text-shadow: 0 0 10px #000;
+  margin-bottom: 2rem;
+}
+
+.hero-btn {
+  color: #fff;
+  border: 1px solid #e67700;
+  border-radius: 10px;
+  padding: 1rem 2rem;
+  background-color: #e67700;
+}
+
+/*--- MENU SECTION ---*/
+
+#menu-text {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.menu-head {
+  font-weight: 700;
+}
+
+.menu-para {
+  font-weight: 530;
+}
+
+/*--- MENU CARD ---*/
+
+#menu-container {
+  display: flex;
+  justify-content: space-evenly;
+  margin-bottom: 3rem;
+}
+
+.menu-card {
+  width: 25vw;
+}
+
+.menu-img {
+  width: 100%;
+  height: 15.8rem;
+}
+
+.menucard-head {
+  font-size: 2.5rem;
+  font-weight: 550;
+  margin-bottom: 1rem;
+}
+
+.menucard-para {
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+/*--- ABOUT US ---*/
+
+#about-container {
+  background-color: #ffec99;
+  text-align: center;
+  padding: 2rem;
+  width: 100%;
+  margin-bottom: 3rem;
+  border-radius: 10px;
+}
+
+.about-head {
+  margin-bottom: 2rem;
+}
+
+/*--- REVIEW ---*/
+
+.review-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+/*--- FOOTER ---*/
+
+#footer-navbar {
+  display: flex;
+  justify-content: space-between;
+
+  /*display:grid;
+  grid-template-column:1fr;
+  grid-template-column:110px 110px;
+  grid-template-row:1fr 0.5fr 0.5fr;*/
+  background-color: #6f4e37;
+  color: #fff;
+  padding: 1rem;
+  border-radius: 10px;
+}
+
+.navfooter-contact {
+  margin-right: 3rem;
+}
+
+.footer-li {
+  margin-bottom: 0.5rem;
+}
+
+.navfootermain-head {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-left: 3rem;
+}
+
+.navfooter-head {
+  font-size: 2rem;
+  font-weight: 550;
+  margin-bottom: 1rem;
+}
+
+.navf-link,
+.navf-contact {
+  margin-bottom: 1rem;
+  color: #fff;
+}
+
+/*--- RESPONSIVE ---*/
+@media (max-width: 1020px) {
+  /*-- 63.75rem --*/
+  .header-head {
+    font-size: 4rem;
+  }
+
+  .herotext-heading {
+    font-size: 5.5rem;
+  }
+
+  .about-para {
+    font-size: 1.7rem;
+    padding-bottom: 1rem;
+  }
+
+  @media (max-width: 875px) {
+    .herotext-heading {
+      font-size: 5rem;
+    }
+
+    .menucard-head {
+      font-size: 2.2rem;
+      font-weight: 550;
+      margin-bottom: 1rem;
+    }
+
+    .menucard-para {
+      font-size: 1.8rem;
+      font-weight: 500;
+      margin-bottom: 1rem;
+    }
+
+    .about-para {
+      font-size: 1.5rem;
+      font-weight: 500;
+      padding-bottom: 10px;
+    }
+  }
+
+  @media (max-width: 796px) {
+    .herotext-heading {
+      font-size: 4.5rem;
+    }
+
+    .menucard-head {
+      font-size: 2rem;
+      font-weight: 550;
+      margin-bottom: 1rem;
+    }
+
+    .menucard-para {
+      font-size: 1.6rem;
+      font-weight: 500;
+      margin-bottom: 1rem;
+    }
+
+    .about-para {
+      font-size: 1.5rem;
+      font-weight: 500;
+      padding-bottom: 10px;
+    }
+  }
+
+  @media (max-width: 716px) {
+    .herotext-heading {
+      font-size: 2.5rem;
+    }
+    .hero-para {
+      font-size: 1.4rem;
+    }
+
+    .hero-btn {
+      font-size: 1.4rem;
+      border-radius: 8px;
+      padding: 0.5rem 1rem;
+    }
+
+    .menucard-head {
+      font-size: 2rem;
+      font-weight: 550;
+      margin-bottom: 1rem;
+    }
+
+    .menucard-para {
+      font-size: 1.6rem;
+      font-weight: 500;
+      margin-bottom: 1rem;
+    }
+
+    .about-para {
+      font-size: 1.5rem;
+      font-weight: 500;
+      padding-bottom: 10px;
+    }
+  }
+}
